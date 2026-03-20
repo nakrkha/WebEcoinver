@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="88" viewBox="0 0 88 88" fill="none">
+  <defs>
+    <linearGradient id="bladeBase" x1="29" y1="22" x2="64" y2="47" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.42" stop-color="#F2F6F8"/>
+      <stop offset="0.75" stop-color="#D1D8DD"/>
+      <stop offset="1" stop-color="#A3ADB4"/>
+    </linearGradient>
+    <linearGradient id="bladeEdge" x1="35" y1="24" x2="61" y2="43" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="1" stop-color="#EEF3F6" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="handleBase" x1="15" y1="45" x2="30" y2="63" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#23272B"/>
+      <stop offset="0.52" stop-color="#090B0D"/>
+      <stop offset="1" stop-color="#353B40"/>
+    </linearGradient>
+    <filter id="knifeShadow" x="6" y="8" width="76" height="72" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="6"/>
+      <feGaussianBlur stdDeviation="4"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.0313726 0 0 0 0 0.137255 0 0 0 0 0.105882 0 0 0 0.22 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_1" result="shape"/>
+    </filter>
+  </defs>
+  <g filter="url(#knifeShadow)" transform="rotate(-24 44 44)">
+    <path d="M32 40.8C44.3 30.6 56.1 23.7 69.4 19.3C67.9 29.6 61 42.6 45.4 56.9L32 40.8Z" fill="url(#bladeBase)" stroke="#758089" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M37.8 44.6C49.8 36.5 58.8 29.3 64.8 22.8" stroke="url(#bladeEdge)" stroke-width="2.7" stroke-linecap="round"/>
+    <path d="M24.3 47.2L33.2 39.8L43.6 52.5L34.8 60.4L24.3 47.2Z" fill="#8E9499"/>
+    <path d="M14.7 49.4C11.8 52 11.5 56.5 14 59.4L19.5 65.8C22.1 68.8 26.7 69.2 29.8 66.7L37.2 60.5L24.4 45.1L14.7 49.4Z" fill="url(#handleBase)"/>
+    <path d="M18.8 46.9L31.1 61.8" stroke="#050608" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M23.8 53.1C24.9 53.1 25.8 52.2 25.8 51.1C25.8 50 24.9 49.1 23.8 49.1C22.7 49.1 21.8 50 21.8 51.1C21.8 52.2 22.7 53.1 23.8 53.1Z" fill="#5A6369"/>
+    <path d="M28.5 58.8C29.6 58.8 30.5 57.9 30.5 56.8C30.5 55.7 29.6 54.8 28.5 54.8C27.4 54.8 26.5 55.7 26.5 56.8C26.5 57.9 27.4 58.8 28.5 58.8Z" fill="#5A6369"/>
+  </g>
+</svg>

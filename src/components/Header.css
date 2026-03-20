@@ -1,0 +1,142 @@
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 8px 4px 18px;
+  margin-bottom: 6px;
+}
+
+.site-logo {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.site-logo img {
+  width: auto;
+  height: 64px;
+  object-fit: contain;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  flex: 1;
+}
+
+.site-nav a,
+.site-tool {
+  color: rgba(8, 35, 27, 0.78);
+  text-decoration: none;
+  transition:
+    color 0.25s ease,
+    transform 0.25s ease,
+    background-color 0.25s ease;
+}
+
+.site-nav a:hover,
+.site-tool:hover {
+  color: var(--green-700);
+  transform: translateY(-1px);
+}
+
+.site-nav a.is-active {
+  color: var(--green-700);
+}
+
+.site-tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.site-tool {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.site-language {
+  gap: 10px;
+  padding-inline: 12px;
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(8, 35, 27, 0.08);
+}
+
+.site-search {
+  width: 42px;
+  padding: 0;
+  background: rgba(8, 35, 27, 0.04);
+  border: 1px solid rgba(8, 35, 27, 0.08);
+}
+
+.site-language-caret {
+  font-size: 0.82rem;
+  color: rgba(8, 35, 27, 0.58);
+}
+
+.flag {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 1px solid rgba(8, 35, 27, 0.08);
+  box-shadow: 0 2px 8px rgba(8, 35, 27, 0.12);
+}
+
+.flag-es {
+  background:
+    linear-gradient(
+      to bottom,
+      #c60b1e 0%,
+      #c60b1e 28%,
+      #ffc400 28%,
+      #ffc400 72%,
+      #c60b1e 72%,
+      #c60b1e 100%
+    );
+}
+
+.flag-en {
+  background:
+    linear-gradient(0deg, transparent 42%, #cf142b 42%, #cf142b 58%, transparent 58%),
+    linear-gradient(90deg, transparent 42%, #cf142b 42%, #cf142b 58%, transparent 58%),
+    linear-gradient(0deg, transparent 34%, #ffffff 34%, #ffffff 66%, transparent 66%),
+    linear-gradient(90deg, transparent 34%, #ffffff 34%, #ffffff 66%, transparent 66%),
+    #012169;
+}
+
+.site-search-icon {
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  color: var(--leaf-900);
+}
+
+@media (max-width: 860px) {
+  .site-header {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .site-logo img {
+    height: 56px;
+  }
+
+  .site-nav {
+    order: 3;
+    width: 100%;
+  }
+}

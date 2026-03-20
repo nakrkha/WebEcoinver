@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;700&display=swap');
+
+:root {
+  --green-500: #268053;
+  --green-700: #16874a;
+  --lime-100: #e4ead3;
+  --sun-400: #ffd573;
+  --leaf-900: #08231b;
+  --cream-50: #f9f6ef;
+  --mist-100: #f2f1ea;
+  --sage-200: #c9d8ae;
+  --accent-orange: #ff8b4e;
+  --accent-red: #db5b3f;
+  --panel: rgba(249, 246, 239, 0.74);
+  --panel-border: rgba(8, 35, 27, 0.08);
+  --shadow-lg: 0 30px 80px rgba(12, 36, 25, 0.18);
+  --shadow-md: 0 18px 40px rgba(12, 36, 25, 0.12);
+  --content-width: 1240px;
+  font-family: 'Space Grotesk', sans-serif;
+  color: var(--leaf-900);
+  background: #f6f5ef;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+button,
+a {
+  font: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.smooth-scroll {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.smooth-scroll-content {
+  width: 100%;
+}
+
+.app-shell {
+  width: 100%;
+  min-height: 100vh;
+  padding: 18px;
+}
+
+.app-shell-home {
+  padding: 0;
+  background: #b6d689;
+}
+
+.app-stage {
+  position: relative;
+  min-height: 100vh;
+  padding: 0 0 64px;
+  background: #f6f5ef;
+  border-radius: 40px;
+  box-shadow: none;
+  isolation: isolate;
+}
+
+.app-stage-home {
+  padding-bottom: 0;
+  background: #b6d689;
+  border-radius: 0;
+  overflow: hidden;
+}
+
+.app-stage::before {
+  content: none;
+}
+
+.app-stage > * {
+  position: relative;
+  z-index: 1;
+}
+
+.page-section {
+  width: min(100%, 1280px);
+  margin: 0 auto;
+}
+
+@media (max-width: 720px) {
+  .app-shell {
+    padding: 12px;
+  }
+
+  .app-stage {
+    border-radius: 28px;
+    padding-bottom: 44px;
+  }
+
+  .app-stage-home {
+    padding-bottom: 0;
+    border-radius: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
